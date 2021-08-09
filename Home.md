@@ -1,5 +1,6 @@
-## Welcome to the MeleeWizard wiki!
+# Welcome to the MeleeWizard wiki!
 
+## House Rules
 There are occasional gaps and ambiguities in the published rules.
 Here are some house rules which attempt to fill in some of these gaps.
 
