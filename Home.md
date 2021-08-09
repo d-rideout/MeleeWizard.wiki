@@ -11,4 +11,6 @@ Here are some house rules which attempt to fill in some of these gaps.
 ### Questions
 Feel free to comment on these!  (in the Discussions tab, or as an Issue ticket, or otherwise)
 
-* Advanced Melee states that only armed opponents cause engagement, while (`plain') Melee make no such stipulation.  Surely a bear is armed with its claws.  So why is a human not armed with its fists?  Does a shield count as a weapon for this purpose?
+1. Advanced Melee states that only armed opponents cause engagement, while (`plain') Melee make no such stipulation.  Surely a bear is armed with its claws.  So why is a human not armed with its fists?  Does a shield count as a weapon for this purpose?
+   * Also: A fighter with only a bow ready causes engagement, no?  Even a fighter with an unloaded heavy crossbow.  But such a fighter has no usable weapon ready.
+   * Proposal?: A 'non-armed opponent' is one with no (usable?) weapon ready, where a 'weapon' is something which can cause damage that turn.  An enemy figure which enters one of the non-armed opponent's front hexes must make a save vs. adjDX _or_ remaining ST, whichever is higher, to avoid becoming engaged.
