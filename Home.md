@@ -18,7 +18,7 @@ Here are some house rules which attempt to address some of these issues.  Feel f
 
 #### On Hand-To-Hand (HTH) Combat
 
-I find the description of the HTH rules slightly confusing, and the original and Advanced rules appear to differ slightly.  We will follow (my understanding of) the Advanced rules: The attacker moves onto the enemy figure *during the movement phase* (a disengaged figure using option IIa, and an engaged figure option IIe), and the outcome of the attempt is resolved then.
+I find the description of the HTH rules slightly confusing, and the original and Advanced rules appear to differ slightly.  We will follow (my understanding of) the Advanced rules: The attacker moves onto the enemy figure *during the movement phase* (a disengaged figure using option IIa, and an engaged figure option IIe), and the outcome of the attempt is resolved then.  The attacking figure *also* gets an action  during the action phase, e.g. to attack!
 
 The Pinning a Foe rules seem grossly unrealistic, since they have almost no regard for ST.  (And they are slightly ambiguous: I assume the success roll is against the attacker's adjDX, as with an ordinary attack.)  A ST 4 adjDX 14 goblin can pin a ST 30 adjDX 11 bear with a roll of 14+3/2=15 or less on 3 dice, and hold it immobile for two entire turns!  Let's also add a ST difference modifier to the success roll, so the goblin's success roll is now 14 + 3/2 - 26/2 = 2 or less on 3 dice.  That seems much more reasonable.
 
