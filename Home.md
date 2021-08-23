@@ -18,10 +18,20 @@ Here are some house rules which attempt to address some of these issues.  Feel f
 
 #### On Hand-To-Hand (HTH) Combat
 
-I find the description of the HTH rules confusing, and the original and Advanced rules appear to differ slightly.  We will follow (my understanding of) the Advanced rules: The attacker moves onto the enemy figure *during the movement phase* (using option IIe: a disengaged figure may move up to half its MA, while an engaged figure can only shift onto the opponent), and the outcome of the attempt is resolved then.  I *presume* that an attacking figure may pass through the front hex of the enemy figure during this movement?  What if another figure is facing that hex?  Can it still pass through it, or are only the front hexes of the attacked enemy figure 'cancelled' by the HTH attack?
+I find the description of the HTH rules confusing, and the original and Advanced rules appear to differ slightly.  In short, the original rules seem to describe engaging in HTH combat as an *action*, while the Advanced rules seem to describe it as a *movement*.  Although we generally adopt the Advanced rules where they differ, in this case I think that the original rules lead to a better game: allowing engaging in HTH as a movement is simply too powerful -- it allows a higher MA character to almost completely trump any non-ranged attack, by simply engaging the attacking figure in HTH combat before they get a chance to act.  [Musings from Myriangia](https://myriangia.wordpress.com/2020/10/07/getting-a-grip-in-hand-to-hand-combat/) has a nice page on this, which includes further rules on *grappling*.  For the moment I am just trying to get a handle on the 'pure' Melee/Wizard rules.
+
+To engage in HTH combat, the attacking figure moves as with any other attack move: up to 1/2 MA if disengaged or shift 0-1 hexes if engaged.  
+During the action phase, it moves a *further* hex, on to the target figure, and rolls the outcome as described in the rules.
+
+
+The **Pinning a Foe** rules seem grossly unrealistic, since they have almost no regard for ST.  (And they are slightly ambiguous: I assume the success roll is against the attacker's adjDX, as with an ordinary attack.)  A ST 4 adjDX 14 goblin can pin a ST 30 adjDX 11 bear with a roll of 14+3/2=15 or less on 3 dice, and hold it immobile for two entire turns!  Let's also add a ST difference modifier to the success roll, so the goblin's success roll is now 14 + 3/2 - 26/2 = 2 or less on 3 dice.  That seems much more reasonable.
+
+##### Alternate HTH rules:
+It is worth play testing the Advanced rules, say with the front hexes of the attacked-enemy-figure-only option below:
+
+The attacker moves onto the enemy figure *during the movement phase* (using option IIe: a disengaged figure may move up to half its MA, while an engaged figure can only shift onto the opponent), and the outcome of the attempt is resolved then.  I *presume* that an attacking figure may pass through the front hex of the enemy figure during this movement?  What if another figure is facing that hex?  Can it still pass through it, or are only the front hexes of the attacked enemy figure 'cancelled' by the HTH attack?
 The attacking figure *also* gets an action  during the action phase, e.g. to attack!
 
-The Pinning a Foe rules seem grossly unrealistic, since they have almost no regard for ST.  (And they are slightly ambiguous: I assume the success roll is against the attacker's adjDX, as with an ordinary attack.)  A ST 4 adjDX 14 goblin can pin a ST 30 adjDX 11 bear with a roll of 14+3/2=15 or less on 3 dice, and hold it immobile for two entire turns!  Let's also add a ST difference modifier to the success roll, so the goblin's success roll is now 14 + 3/2 - 26/2 = 2 or less on 3 dice.  That seems much more reasonable.
 
 ### Questions
 I have not decided how to handle these issues.  Feel free to comment on them!  
@@ -29,4 +39,6 @@ I have not decided how to handle these issues.  Feel free to comment on them!
 1. Advanced Melee states that only armed opponents cause engagement, while (`plain') Melee make no such stipulation.  Surely a bear is armed with its claws.  So why is a human not armed with its fists?  Does a shield count as a weapon for this purpose?
    * Also: A fighter with only a bow ready causes engagement, no?  Even a fighter with an unloaded heavy crossbow.  But such a fighter has no usable weapon ready.
    * Proposal?: A 'non-armed opponent' is one with no (usable?) weapon ready, where a 'weapon' is something which can cause damage that turn.  An enemy figure which enters one of the non-armed opponent's front hexes must make a save vs. adjDX _or_ remaining ST, whichever is higher, to avoid becoming engaged.
+> I am leaning toward the original rules here, for simplicity.
 2. See the questions about front hexes of enemy figures during an HTH attack above.  To what extent is an HTH attack allowed to pass through the front hexes of enemy figures during an HTH attack from a disengaged figure?  I suppose that only attacked figures' front hexes are 'cancelled' during this movement, so that if another enemy faces a hex then the attacking figure must end its movement there, and wait until next turn to engage in HTH combat?
+> This issue is obviated by reverting to the original rules for HTH combat.
