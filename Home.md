@@ -42,3 +42,17 @@ I have not decided how to handle these issues.  Feel free to comment on them!
 > I am leaning toward the original rules here, for simplicity.
 2. See the questions about front hexes of enemy figures during an HTH attack above.  To what extent is an HTH attack allowed to pass through the front hexes of enemy figures during an HTH attack from a disengaged figure?  I suppose that only attacked figures' front hexes are 'cancelled' during this movement, so that if another enemy faces a hex then the attacking figure must end its movement there, and wait until next turn to engage in HTH combat?
 > This issue is obviated by reverting to the original rules for HTH combat.
+
+What if we do not modify the movement through front hexes rules for HTH engagement?  Then, for a disengaged figure to enter HTH combat during the movement phase, it would have to enter via a side or rear hex (depending on difference between MA's of course).  This would make the details of character placement even more high stake than usual, as you may have to keep track of all ways in which an enemy figure can enter your hex via the side or rear, if you don't want to end up disarmed and on the floor *during the movement phase*!
+
+I feel uncomfortable with rules which place so much emphasis on the completely arbitrary initiative roll.  But maybe this 'variance in outcomes' is a desirable feature?  So that the underdog can have a fighting chance?  Perhaps one wants such variability and complication for a one off battle, but not for an extended adventure?
+
+***
+
+<a href='http::google.com'>can I just write plain html in md files???</a>  Seems not quite...
+<table>
+<tr>
+<th>How about an html table?</th><th>Yes</th><th>No</th><th>Sorta</th>
+<tr><td></td><td>XXX!</td><td></td><td></td></tr>
+<td>Why wrestle with markdown then? ...</td><td></td><td></td><td>mix both together?</td>
+</table>
