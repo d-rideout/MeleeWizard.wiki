@@ -11,6 +11,11 @@ Here are some house rules which attempt to address some of these issues.  Feel f
 * Advanced rules generally take precedence over the original when they differ.
 * The rules describe player-based initiative.  We also allow party- and character- based initiative.  I think character-based is most realistic and most interesting tactically, though a bit more complicated to execute.
 * 'Roll out' damage multipliers.  So a double damage dagger attack does 2-2 damage.  This reduces the probability of a hit doing zero damage.
+* ST cost of spells can cause unconsciousness but no DX penalties:
+  - Spell cost does not contribute to being stunned
+  - A wizard reduced to 4 ST by casting spells, which then suffers 1 hit of damage, will be at -3 DX
+  - A wizard reduced to 4 ST from damage, which then casts a spell of cost 1, will suffer no DX penalty
+* An Aid spell can temporarily remove the -3 DX penalty due to ST <= 3, but the penalty returns when the Aid spell wears off.
 
 ### Comments & Discussion
 
