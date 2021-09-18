@@ -7,7 +7,7 @@ I have two versions of the rules, the original *Melee "Micro Game 3"*, published
 There are occasional gaps, ambiguities, and discrepancies in the published rules.
 Here are some house rules which attempt to address some of these issues.  Feel free to leave comments about anything on this page (in the Discussions tab, or as an Issue ticket, or otherwise).
 
-See also [doc/HouseRules.md](../../blob/master/doc/HouseRules.md).
+See also [doc/HouseRules.md](../.././blob/master/doc/HouseRules.md).
 
 * Minimum attack damage is zero.
 * Advanced rules generally take precedence over the original when they differ.
