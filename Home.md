@@ -4,6 +4,9 @@ I have two versions of the rules, the original *Melee "Micro Game 3"*, published
 <!--I will refer to the original version as 'Basic', and the newer version as 'Advanced' (and similarly for the original and Advanced versions of Wizard).-->
 
 ## House Rules
+[... have been moved to doc/HouseRules.md](../.././blob/master/doc/HouseRules.md).  They will likely make it back here in some form some day.
+
+<!--
 There are occasional gaps, ambiguities, and discrepancies in the published rules.
 Here are some house rules which attempt to address some of these issues.  Feel free to leave comments about anything on this page (in the Discussions tab, or as an Issue ticket, or otherwise).
 
@@ -52,7 +55,8 @@ I have not decided how to handle these issues.  Feel free to comment on them!
 
 What if we do not modify the movement through front hexes rules for HTH engagement?  Then, for a disengaged figure to enter HTH combat during the movement phase, it would have to enter via a side or rear hex (depending on difference between MA's of course).  This would make the details of character placement even more high stake than usual, as you may have to keep track of all ways in which an enemy figure can enter your hex via the side or rear, if you don't want to end up disarmed and on the floor *during the movement phase*!
 
-I feel uncomfortable with rules which place so much emphasis on the completely arbitrary initiative roll.  But maybe this 'variance in outcomes' is a desirable feature?  So that the underdog can have a fighting chance?  Perhaps one wants such variability and complication for a one off battle, but not for an extended adventure?
+I feel uncomfortable with rules which place so much emphasis on the completely arbitrary initiative roll.  But maybe this 'variance in outcomes' is a desirable feature?  So that the underdog can have a fighting chance?  Perhaps one wants such variability and complication for a one off battle, but not for an extended adventure? -->
+
 <!--
 ***
 
